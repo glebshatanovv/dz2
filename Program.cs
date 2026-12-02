@@ -4,7 +4,6 @@ class Program
     static void Main()
     {
         Console.WriteLine("Тип данных - Максимальное значение - Минимальное значение");
-
         Console.WriteLine("sbyte - " + sbyte.MaxValue + " - " + sbyte.MinValue);
         Console.WriteLine("byte - " + byte.MaxValue + " - " + byte.MinValue);
         Console.WriteLine("short - " + short.MaxValue + " - " + short.MinValue);
