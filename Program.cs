@@ -6,16 +6,17 @@ class Program
     {
         Console.Write("Введите строку: ");
         string text = Console.ReadLine();
-        string result = "";
-        foreach (char c in text)
+        Console.Write("Введите подстроку: ");
+        string sub = Console.ReadLine();
+        int count = 0;
+        int index = 0;
+
+        while ((index = text.IndexOf(sub, index)) != -1)
         {
-            if (char.IsLower(c))
-                result += char.ToUpper(c);
-            else if (char.IsUpper(c))
-                result += char.ToLower(c);
-            else
-                result += c;
+            count++;
+            index += sub.Length;
         }
-        Console.WriteLine("Результат: " + result);
+
+        Console.WriteLine("Количество вхождений: " + count);
     }
 }
