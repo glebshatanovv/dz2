@@ -1,19 +1,21 @@
 ﻿using System;
+
 class Program
 {
-    static void Main()
+    static void Main(string[] args)
     {
-        Console.WriteLine("Тип данных - Максимальное значение - Минимальное значение");
-        Console.WriteLine("sbyte - " + sbyte.MaxValue + " - " + sbyte.MinValue);
-        Console.WriteLine("byte - " + byte.MaxValue + " - " + byte.MinValue);
-        Console.WriteLine("short - " + short.MaxValue + " - " + short.MinValue);
-        Console.WriteLine("ushort - " + ushort.MaxValue + " - " + ushort.MinValue);
-        Console.WriteLine("int - " + int.MaxValue + " - " + int.MinValue);
-        Console.WriteLine("uint - " + uint.MaxValue + " - " + uint.MinValue);
-        Console.WriteLine("long - " + long.MaxValue + " - " + long.MinValue);
-        Console.WriteLine("ulong - " + ulong.MaxValue + " - " + ulong.MinValue);
-        Console.WriteLine("float - " + float.MaxValue + " - " + float.MinValue);
-        Console.WriteLine("double - " + double.MaxValue + " - " + double.MinValue);
-        Console.WriteLine("decimal - " + decimal.MaxValue + " - " + decimal.MinValue);
+        Console.WriteLine("Введите имя:");
+        string name = Console.ReadLine();
+        Console.WriteLine("Введите город:");
+        string city = Console.ReadLine();
+        Console.WriteLine("Введите возраст:");
+        int age = Convert.ToInt32(Console.ReadLine());
+        Console.WriteLine("Введите PIN-код:");
+        string pin = Console.ReadLine();
+        Console.WriteLine("\nИнформация о пользователе:");
+        Console.WriteLine("Имя: " + name);
+        Console.WriteLine("Город: " + city);
+        Console.WriteLine("Возраст: " + age);
+        Console.WriteLine("PIN-код: " + pin);
     }
 }
