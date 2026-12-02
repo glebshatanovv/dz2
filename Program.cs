@@ -2,21 +2,17 @@
 
 class Program
 {
-    static void Main(string[] args)
+    static void Main()
     {
-        Console.Write("Введите строку: ");
-        string text = Console.ReadLine();
-        Console.Write("Введите подстроку: ");
-        string sub = Console.ReadLine();
-        int count = 0;
-        int index = 0;
+        Console.WriteLine("стандартная цена:");
+        int normPrice = Convert.ToInt32(Console.ReadLine());
+        Console.WriteLine("скидка в Duty Free");
+        int salePrice = Convert.ToInt32(Console.ReadLine());
+        Console.WriteLine("стоимость отпуска");
+        int holidayPrice = Convert.ToInt32(Console.ReadLine());
+        int discount = normPrice * salePrice / 100;
 
-        while ((index = text.IndexOf(sub, index)) != -1)
-        {
-            count++;
-            index += sub.Length;
-        }
-
-        Console.WriteLine("Количество вхождений: " + count);
+        int result = holidayPrice / discount;
+        Console.WriteLine($"кол-во бутылок фактически закрывающее отпуск: {result}");
     }
 }
