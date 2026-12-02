@@ -4,18 +4,18 @@ class Program
 {
     static void Main(string[] args)
     {
-        Console.WriteLine("Введите имя:");
-        string name = Console.ReadLine();
-        Console.WriteLine("Введите город:");
-        string city = Console.ReadLine();
-        Console.WriteLine("Введите возраст:");
-        int age = Convert.ToInt32(Console.ReadLine());
-        Console.WriteLine("Введите PIN-код:");
-        string pin = Console.ReadLine();
-        Console.WriteLine("\nИнформация о пользователе:");
-        Console.WriteLine("Имя: " + name);
-        Console.WriteLine("Город: " + city);
-        Console.WriteLine("Возраст: " + age);
-        Console.WriteLine("PIN-код: " + pin);
+        Console.Write("Введите строку: ");
+        string text = Console.ReadLine();
+        string result = "";
+        foreach (char c in text)
+        {
+            if (char.IsLower(c))
+                result += char.ToUpper(c);
+            else if (char.IsUpper(c))
+                result += char.ToLower(c);
+            else
+                result += c;
+        }
+        Console.WriteLine("Результат: " + result);
     }
 }
